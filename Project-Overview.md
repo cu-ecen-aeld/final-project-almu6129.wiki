@@ -36,6 +36,7 @@ Alex Mueller repo: https://github.com/cu-ecen-aeld/final-project-almu6129.git
 # Team project members:
 
 Alex Mueller (Software Developer)
+
 Bharath Varma Gowribidanur Chinnappa (Software Developer)
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
