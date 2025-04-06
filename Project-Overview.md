@@ -32,9 +32,10 @@ ApplicationX code will be hosted in in a repository at [TBD]
 We request X additional repositories for application Y and Z.
 # Group Overview
 
-Alex Mueller repo: 
+Alex Mueller repo: https://github.com/cu-ecen-aeld/final-project-almu6129.git
 # Team project members:
 
-TBD: list members. List high level role in the project for each member
+Alex Mueller (Software Developer)
+Bharath Varma Gowribidanur Chinnappa (Software Developer)
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
