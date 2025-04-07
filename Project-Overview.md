@@ -13,7 +13,7 @@ Our project will use the Nvidia Jetson Nano 4Gb.
 We are sourcing one Nvidia Jetson Nano and were hoping to source one additional from the ECEE department. 
 # Open Source Projects Used
 
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+We intend to use OpenCV (https://opencv.org/).
 # Previously Discussed Content
 
 We plan on using code previously developed for aesdsocket to pass information back to a client on a host machine or cloud instance. The project will leverage previously discussed information on socket programming with C.
