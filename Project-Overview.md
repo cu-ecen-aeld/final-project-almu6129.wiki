@@ -6,9 +6,9 @@ TBD: Add your project overview, including goals and motivation. Include at least
 We will use Yocto to build the images for the Jetson Nano.
 # Hardware Platform
 
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+Our project will use the Nvidia Jetson Nano 4Gb.
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+We are sourcing one Nvidia Jetson Nano and were hoping to source one additional from the ECEE department. 
 # Open Source Projects Used
 
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
