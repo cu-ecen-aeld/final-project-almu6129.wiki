@@ -41,4 +41,4 @@ Alex Mueller (Software Developer)
 
 Bharath Varma Gowribidanur Chinnappa (Software Developer)
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+Schedule is on this project: https://github.com/users/almu6129/projects/1
