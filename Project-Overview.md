@@ -16,10 +16,10 @@ We are sourcing one Nvidia Jetson Nano and were hoping to source one additional 
 We intend to use OpenCV (https://opencv.org/).
 # Previously Discussed Content
 
-We plan on using code previously developed for aesdsocket to pass information back to a client on a host machine or cloud instance. The project will leverage previously discussed information on socket programming with C.
+We plan on using code previously developed for aesdsocket to pass information back to a client on a host machine or cloud instance. The project will leverage previously discussed information on socket programming with C. There will be many novel topics explored in creating this server that were not covered in the socket programming assignments.
 # New Content
 
-We will explore HTTP, computer vision, and using Yocto with the Nvidia Jetson Nano as the target.
+We will explore HTTP, computer vision, and using Yocto with the Nvidia Jetson Nano as the target. We will also explores methods for creating GUIs and using different IPC methods between different areas of the project.
 # Shared Material
 
 We are looking into work from previous semesters in order to cut down on trivial mistakes. 
