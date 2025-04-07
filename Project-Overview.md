@@ -14,7 +14,7 @@ We are sourcing one Nvidia Jetson Nano and were hoping to source one additional 
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
 # Previously Discussed Content
 
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+We plan on using code previously developed for aesdsocket to pass information back to a client on a host machine or cloud instance. The assignment will leverage previously discussed information on socket programming with C.
 # New Content
 
 TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
