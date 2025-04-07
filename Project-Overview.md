@@ -1,6 +1,7 @@
 # Overview
 
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+This project attempts to explore multiple aspects of systems/kernel programming on the Nvidia Jetson Nano. It uses Yocto to roll a custom linux distribution. We will use pre-trained models to explore computer vision on the board once we have a bootable linux image. This information will be communicated to the end user over the network and a graphical user interface.
+
 ![](https://github.com/cu-ecen-aeld/final-project-almu6129/blob/main/final_embedded_linux_image.jpg)
 # Target Build System
 
