@@ -14,6 +14,8 @@ We are sourcing one Nvidia Jetson Nano and were hoping to source one additional 
 # Open Source Projects Used
 
 We intend to use OpenCV (https://opencv.org/).
+
+We intend to use Yocto for rolling our custom distro(https://www.yoctoproject.org/)
 # Previously Discussed Content
 
 We plan on using code previously developed for aesdsocket to pass information back to a client on a host machine or cloud instance. The project will leverage previously discussed information on socket programming with C. There will be many novel topics explored in creating this server that were not covered in the socket programming assignments.
