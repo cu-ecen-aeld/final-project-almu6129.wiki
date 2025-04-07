@@ -1,6 +1,6 @@
 # Overview
 
-This project attempts to explore multiple aspects of systems/kernel programming on the Nvidia Jetson Nano. It uses Yocto to roll a custom linux distribution. We will use pre-trained models to explore computer vision on the board once we have a bootable linux image. This information will be communicated to the end user over the network and a graphical user interface.
+This project attempts to explore multiple aspects of systems/kernel programming on the Nvidia Jetson Nano. It uses Yocto to roll a custom linux distribution. We will use pre-trained models to explore computer vision on the board once we have a bootable linux image. This information will be communicated to the end user over the network and a graphical user interface. We will also develop a simple char device driver if time permits.
 
 ![](https://github.com/cu-ecen-aeld/final-project-almu6129/blob/main/final_embedded_linux_image.jpg)
 # Target Build System
@@ -16,6 +16,8 @@ We are sourcing one Nvidia Jetson Nano and were hoping to source one additional 
 We intend to use OpenCV (https://opencv.org/).
 
 We intend to use Yocto for rolling our custom distro(https://www.yoctoproject.org/)
+
+GUI package https://doc.qt.io/qt-6/qtgui-index.html
 # Previously Discussed Content
 
 We plan on using code previously developed for aesdsocket to pass information back to a client on a host machine or cloud instance. The project will leverage previously discussed information on socket programming with C. There will be many novel topics explored in creating this server that were not covered in the socket programming assignments.
@@ -33,9 +35,9 @@ https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Docker-on-Jetson-Nan
 https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/OpenCV-on-Yocto-Image
 # Source Code Organization
 
-Buildroot or Yocto Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-almu6129.git
+Yocto Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-almu6129.git
 
-ApplicationX code will be hosted in in a repository at 
+ApplicationX code will be hosted in a sub repository under the main final project repository. 
 
 # Group Overview
 
