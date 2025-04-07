@@ -19,13 +19,11 @@ We intend to use OpenCV (https://opencv.org/).
 We plan on using code previously developed for aesdsocket to pass information back to a client on a host machine or cloud instance. The project will leverage previously discussed information on socket programming with C.
 # New Content
 
-TBD: discuss what novel things we will explore
+We will explore HTTP, computer vision, and using Yocto with the Nvidia Jetson Nano as the target.
 # Shared Material
 
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
 # Source Code Organization
-
-TBD: Modify the content below:
 
 Buildroot or Yocto Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-almu6129.git
 
