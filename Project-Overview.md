@@ -2,7 +2,7 @@
 
 TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
 
-
+![](final_embedded_linux_image.jpg)
 # Target Build System
 
 We will use Yocto to build the images for the Jetson Nano.
