@@ -22,7 +22,13 @@ We plan on using code previously developed for aesdsocket to pass information ba
 We will explore HTTP, computer vision, and using Yocto with the Nvidia Jetson Nano as the target.
 # Shared Material
 
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+We are looking into work from previous semesters in order to cut down on trivial mistakes. 
+
+https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/NVIDIA-Jetson-Nano-Deepstream---Docker-Example
+
+https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Docker-on-Jetson-Nano
+
+https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/OpenCV-on-Yocto-Image
 # Source Code Organization
 
 Buildroot or Yocto Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-almu6129.git
