@@ -27,7 +27,7 @@ TBD: Modify the content below:
 
 Buildroot or Yocto Repository will be hosted at [TBD]
 
-ApplicationX code will be hosted in in a repository at git@github.com:cu-ecen-aeld/final-project-almu6129.git
+ApplicationX code will be hosted in in a repository at https://github.com/cu-ecen-aeld/final-project-almu6129.git
 
 # Group Overview
 
