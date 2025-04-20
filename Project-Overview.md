@@ -17,6 +17,8 @@ We intend to use OpenCV (https://opencv.org/).
 
 We intend to use Yocto for rolling our custom distro(https://www.yoctoproject.org/)
 
+We intend to use Gstreamer for sending the video feed back to a base station (https://gstreamer.freedesktop.org/)
+
 GUI package https://doc.qt.io/qt-6/qtgui-index.html
 # Previously Discussed Content
 
