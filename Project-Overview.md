@@ -46,6 +46,8 @@ ApplicationX code will be hosted in a sub repository under the main final projec
 Alex Mueller repo: https://github.com/cu-ecen-aeld/final-project-almu6129.git
 
 Shared Project Page: https://github.com/users/almu6129/projects/1
+
+Bharath Varma Repo: https://github.com/bharathvarmaCU18/aesd_final_project
 # Team project members:
 
 Alex Mueller (Software Developer)
